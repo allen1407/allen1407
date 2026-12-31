@@ -1,5 +1,5 @@
 <!-- Allen Peter -->
-<a href="https://allen-peter-seven.vercel.app"><img src="images/banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them. A Mumbai local train rides along a sound wave, with the letter A in ten scripts in its windows."></a>
+<a href="https://allen-peter-seven.vercel.app"><img src="images/train-banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them. A Mumbai local train rides along a sound wave, with the letter A in ten scripts in its windows."></a>
 
 <h3 align="center">
   <a href="https://allen-peter-seven.vercel.app">Portfolio</a> &nbsp;·&nbsp;
