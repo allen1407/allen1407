@@ -1,5 +1,5 @@
 <!-- Allen Peter -->
-<a href="https://allen-peter-seven.vercel.app"><img src="images/banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them."></a>
+<a href="https://allen-peter-seven.vercel.app"><img src="images/banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them. A Mumbai local train rides along a sound wave, with the letter A in ten scripts in its windows."></a>
 
 <h3 align="center">
   <a href="https://allen-peter-seven.vercel.app">Portfolio</a> &nbsp;·&nbsp;
@@ -36,10 +36,10 @@ A Marathi voice assistant for government schemes, built with a team. It checks f
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://adlib-agency.vercel.app"><img src="images/adlib.webp" alt="Adlib homepage changing between playful, calm and bold designs"></a>
-<h3><a href="https://adlib-agency.vercel.app">Adlib</a></h3>
-A design agency homepage that redesigns itself around your brief. Change one word and the whole page follows.<br><br>
-<sub>Next.js · TypeScript · Tailwind CSS · <a href="https://github.com/allen1407/adlib-agency">Code</a></sub>
+<a href="https://pulse-analytics-seven.vercel.app/heatmaps"><img src="images/pulse-analytics.webp" alt="Pulse Analytics click heatmap for a demo store"></a>
+<h3><a href="https://pulse-analytics-seven.vercel.app/heatmaps">Pulse Analytics</a></h3>
+Shows how people use a website: their sessions, the paths they take and a heatmap of where they click.<br><br>
+<sub>JavaScript · <a href="https://github.com/allen1407/pulse-analytics">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://sangath-nu.vercel.app"><img src="images/sangath.webp" alt="Sangath sign-in page in Konkani, with a Goan house by the sea"></a>
@@ -64,7 +64,7 @@ Turns a code repo into a formatted IEEE paper, with references it has checked.<b
 </tr>
 </table>
 
-**Also:** [Pulse Analytics](https://pulse-analytics-seven.vercel.app), sessions and click heatmaps for any site · [Health Passport](https://github.com/allen1407/student-certificate-verification), medical records shared by consent through smart contracts
+**Also:** [Health Passport](https://github.com/allen1407/student-certificate-verification), medical records shared by consent through smart contracts
 
 ## Where I've worked
 
