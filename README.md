@@ -1,141 +1,98 @@
-<p align="center">
-  <img src="./banner.svg" alt="Allen Peter: AI + XR developer" width="100%">
-</p>
+<!-- Allen Peter -->
+<a href="https://allen-peter-seven.vercel.app"><img src="images/banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them."></a>
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=5EE7FF&center=true&vCenter=true&width=720&lines=Full-stack+AI+apps%3A+React+%2B+Node.js+%2B+LLMs;Talking+3D+avatars+in+Unity+%2B+Blender;Indic+lip-sync%3A+phoneme+%E2%86%92+viseme;WebAR+that+runs+in+any+browser;Open+to+AI+full-stack+%2B+XR+roles" alt="Typing intro"></a>
-</p>
+<h3 align="center">
+  <a href="https://allen-peter-seven.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/allen-peter-469999354">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:peterallen833@gmail.com">Email</a>
+</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/allen-peter-469999354/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:peterallen833@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://ar-bye.vercel.app"><img src="https://img.shields.io/badge/Try_Shankh_AR-7C3AED?style=for-the-badge&logo=googlecardboard&logoColor=white" alt="Try Shankh AR"></a>
-</p>
+I'm a computer engineering student in Mumbai. I like building things people can use just by talking: a helper for senior citizens in Goa, a Marathi guide to government schemes, a voice agent for paint dealers. For fun, I put the whole Mumbai local on a 3D map.
 
-<br>
+**I graduate in 2027 and I'm open to AI and software roles.**
 
-### 🥽 What I'm building
+## An avatar that speaks Indian languages
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://allen-peter-seven.vercel.app/#talk"><img src="images/avatar.webp" width="100%" alt="A 3D avatar moving his lips to say hello in Tamil, Hindi, Marathi and English"></a>
 
-**Shankh: AR/VR Financial Chatbot** &nbsp;`🔒 private`
+Most lip-sync is tuned for English. **[indic-viseme](https://github.com/allen1407/indic-phoneme-visemes)** is my open-source library that turns text in Indian scripts into timed mouth shapes. **[Type a word and watch him say it](https://allen-peter-seven.vercel.app/#talk)**
 
-A financial chatbot that holds conversations in **Indic languages** through a custom 3D avatar built in Blender and brought to life in Unity.
-
-![Unity](https://img.shields.io/badge/Unity-000?style=flat-square&logo=unity) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white) ![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=flat-square)
-
-<sub>Code is private (InfinityPool). Happy to walk through it.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**Shankh AR** &nbsp;[`▶ live demo`](https://ar-bye.vercel.app) · [`repo`](https://github.com/allen1407/ar-bye)
-
-Point your phone at a printed marker and the animated Shankh avatar appears on it. Runs in the browser, no app install.
-
-![MindAR](https://img.shields.io/badge/MindAR-222?style=flat-square) ![A-Frame](https://img.shields.io/badge/A--Frame-EF2D5E?style=flat-square&logo=aframe&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs) ![GLB](https://img.shields.io/badge/GLB-5C2D91?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Indic Lip-Sync / Viseme Engine**
-
-Maps Indic-language speech phonemes to visemes and drives blend-shape facial animation, so avatars' mouths match what they say.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-**PlateVerse: AR Food Preview**
-
-Diners scan a QR code and see the dish as an interactive 3D model in their browser before they order.
-
-![WebAR](https://img.shields.io/badge/WebAR-7C3AED?style=flat-square) ![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs) ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl) ![GLB](https://img.shields.io/badge/GLB-5C2D91?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-### 🌐 Full-stack & AI products
+## Things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**Dealer Complaint AI Voice Agent** &nbsp;`full-stack web app`
-
-Dealers speak a complaint in their own Indian language. The app transcribes it, generates an LLM summary, and shows a ready-to-act review to the company's team. Built for Kansai Nerolac's dealer complaint process.
-
-![Speech-to-Text](https://img.shields.io/badge/Speech--to--Text-0F766E?style=flat-square) ![LLM](https://img.shields.io/badge/LLM-412991?style=flat-square&logo=openai&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel)
-
+<a href="https://mumbai-local-3d.amplify.app"><img src="images/mumbai-local.webp" alt="Mumbai Local 3D: a station sign above a 3D city with trains at a platform"></a>
+<h3><a href="https://mumbai-local-3d.amplify.app">Mumbai Local 3D</a></h3>
+The city's local trains, metro and monorail on a real 3D map, in the browser. Pick a station and ride at the door.<br><br>
+<sub>Three.js · OpenStreetMap · <a href="https://github.com/allen1407/mumbai-local-train-simulator">Code</a></sub>
 </td>
 <td width="50%" valign="top">
-
-**AI Portfolio Rebalancer & Finance Tracker**
-
-A web app that analyses financial portfolios and gives rebalancing insights using GPT and data analytics.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
+<a href="https://seva-sakhi-unified.vercel.app"><img src="images/seva-sakhi.webp" alt="Seva Sakhi home page"></a>
+<h3><a href="https://seva-sakhi-unified.vercel.app">Seva Sakhi</a></h3>
+A Marathi voice assistant for government schemes, built with a team. It checks forms, registers grievances and explains official letters aloud.<br><br>
+<sub>FastAPI · Sarvam · Bhashini · <a href="https://github.com/allen1407/seva-sakhi-unified">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://adlib-agency.vercel.app"><img src="images/adlib.webp" alt="Adlib homepage changing between playful, calm and bold designs"></a>
+<h3><a href="https://adlib-agency.vercel.app">Adlib</a></h3>
+A design agency homepage that redesigns itself around your brief. Change one word and the whole page follows.<br><br>
+<sub>Next.js · TypeScript · Tailwind CSS · <a href="https://github.com/allen1407/adlib-agency">Code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://sangath-nu.vercel.app"><img src="images/sangath.webp" alt="Sangath sign-in page in Konkani, with a Goan house by the sea"></a>
+<h3><a href="https://sangath-nu.vercel.app">Sangath</a></h3>
+A voice-first helper for senior citizens in Goa, in Konkani, Marathi, Hindi and English. A working prototype with sample people.<br><br>
+<sub>FastAPI · Bhashini · Postgres</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fraud-detection-sentinel.vercel.app"><img src="images/sentinel.webp" alt="Sentinel fraud dashboard"></a>
+<h3><a href="https://fraud-detection-sentinel.vercel.app">Sentinel</a></h3>
+Two models score each card payment, SHAP shows why, and uncertain cases go to a person.<br><br>
+<sub>Keras · SHAP · Streamlit · <a href="https://github.com/allen1407/fraud-detection-system">Code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/allen1407/ieee-paper-generator"><img src="images/ieee-paper.webp" alt="Pages of a generated IEEE paper"></a>
+<h3><a href="https://github.com/allen1407/ieee-paper-generator">IEEE Paper Generator</a></h3>
+Turns a code repo into a formatted IEEE paper, with references it has checked.<br><br>
+<sub>Python · Word · LaTeX · <a href="https://github.com/allen1407/ieee-paper-generator">Code</a></sub>
 </td>
 </tr>
 </table>
 
-### 🧭 Journey
+**Also:** [Pulse Analytics](https://pulse-analytics-seven.vercel.app), sessions and click heatmaps for any site · [Health Passport](https://github.com/allen1407/student-certificate-verification), medical records shared by consent through smart contracts
 
-- **Software Engineering Intern** · InfinityPool Finnotech · *1 year*<br>
-  Developed Shankh: designed the Blender avatar, integrated it in Unity, and worked on AI/NLP, Indic speech and lip-sync, and backend APIs.
-- **IT Intern, Digital team** · Kansai Nerolac Paints · *Jun – Jul 2026*<br>
-  Contributed to an AI voice agent for dealer complaints, process automation, and a Microsoft Power Pages self-service portal.
-- **Machine Learning Intern** · IISER Mohali · *15 days*<br>
-  Built and evaluated ML models on research data.
-- **B.Tech, Computer Engineering** · FCRIT, Vashi · *May 2027*
+## Where I've worked
 
-### 🧰 Toolkit
+**Kansai Nerolac Paints**, IT/SAP Support Intern · <sub>Jun to Jul 2026</sub><br>
+Built more than 23 automated systems and deployed the dealer voice agent. One process went from **3 hours to 2 minutes**.
 
-<table>
-<tr>
-<td width="140"><b>XR &amp; 3D</b></td>
-<td><img src="https://skillicons.dev/icons?i=unity,blender,threejs&theme=dark" alt="unity,blender,threejs"><br><sub>AR Foundation · MindAR · A-Frame · WebGL · Maya</sub></td>
-</tr>
-<tr>
-<td width="140"><b>AI / ML</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" alt="python,pytorch,tensorflow,sklearn"><br><sub>NLP · LLM APIs</sub></td>
-</tr>
-<tr>
-<td width="140"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=cs,js,c,java,html&theme=dark" alt="cs,js,c,java,html"></td>
-</tr>
-<tr>
-<td width="140"><b>Full-Stack Web</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi&theme=dark" alt="react,nodejs,flask,fastapi"><br><sub>React frontends · Node.js &amp; Python REST APIs · Streamlit</sub></td>
-</tr>
-<tr>
-<td width="140"><b>Data &amp; Cloud</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,gcp,vercel&theme=dark" alt="mongodb,mysql,supabase,gcp,vercel"></td>
-</tr>
-</table>
+**InfinityPool Finnotech**, Software Engineering Intern · <sub>Jun 2025 to Apr 2026</sub><br>
+Built the Python APIs behind a multilingual AR finance chatbot, designed its 3D avatar and mapped speech to mouth shapes.
 
-### 📊 Activity
+**IISER Mohali**, Machine Learning Intern · <sub>15 days</sub><br>
+Built and evaluated models on research data.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=allen1407&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=0e1433&title_color=5ee7ff&icon_color=a78bfa&text_color=c7d2fe&hide_border=true&border_radius=14" alt="GitHub stats" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=allen1407&layout=compact&bg_color=0e1433&title_color=5ee7ff&text_color=c7d2fe&hide_border=true&border_radius=14" alt="Top languages" width="49%">
+## Paper and awards
+
+**IEEE 2026:** I published a paper on predicting drug solubility, as primary author.<br>
+**Awards:** first prize at the Sparkathon ideathon, and the Best Mini Project Award 2024–25.
+
+## What I work with
+
+<p>
+  <a href="https://allen-peter-seven.vercel.app/#skills">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/skills-dark.svg">
+      <img src="images/skills-light.svg" alt="Python, FastAPI, Flask, scikit-learn, React, Next.js, TypeScript, JavaScript, Node.js, MongoDB, MySQL, Unity, Blender, Three.js, Docker, Azure, Google Cloud and GitHub Actions">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=allen1407&background=0E1433&border=0E1433&ring=A78BFA&fire=5EE7FF&currStreakLabel=5EE7FF&sideLabels=C7D2FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B93C9&stroke=2A3366&hide_border=true&border_radius=14" alt="Contribution streak" width="80%">
-</p>
+---
 
-### 🏅 Highlights
-
-🥇 First Prize, Sparkathon &nbsp;·&nbsp; 🏆 Best Mini Project Award 2024–25 &nbsp;·&nbsp; 💼 Treasurer, CSI FCRIT
-
-<p align="center">
-  <img src="./footer.svg" alt="Let's build the spatial web together" width="100%">
-</p>
+<p align="center"><b>Have something people should be able to just talk to?</b><br><a href="mailto:peterallen833@gmail.com">Write to me</a></p>
