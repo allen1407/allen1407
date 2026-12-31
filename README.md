@@ -1,5 +1,5 @@
 <!-- Allen Peter -->
-<a href="https://allen-peter-seven.vercel.app"><img src="images/train-banner.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them. A Mumbai local train rides along a sound wave, with the letter A in ten scripts in its windows."></a>
+<a href="https://allen-peter-seven.vercel.app"><img src="images/allen-peter.svg" width="100%" alt="Allen Peter. I build software that listens to Indian languages and answers in them. A Mumbai local train rides along a sound wave, with the letter A in ten scripts in its windows."></a>
 
 <h3 align="center">
   <a href="https://allen-peter-seven.vercel.app">Portfolio</a> &nbsp;·&nbsp;
@@ -36,10 +36,10 @@ A Marathi voice assistant for government schemes, built with a team. It checks f
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://pulse-analytics-seven.vercel.app/heatmaps"><img src="images/pulse-analytics.webp" alt="Pulse Analytics click heatmap for a demo store"></a>
-<h3><a href="https://pulse-analytics-seven.vercel.app/heatmaps">Pulse Analytics</a></h3>
-Shows how people use a website: their sessions, the paths they take and a heatmap of where they click.<br><br>
-<sub>JavaScript · <a href="https://github.com/allen1407/pulse-analytics">Code</a></sub>
+<a href="https://github.com/allen1407/Molecular-solubility"><img src="images/solubility.webp" alt="Scatter plot of 1,144 molecules: the oilier a molecule is, the less it dissolves in water"></a>
+<h3><a href="https://github.com/allen1407/Molecular-solubility">Solubility Prediction</a></h3>
+Type in a molecule and it predicts how well it dissolves in water, an early question for any new drug. Built with a team.<br><br>
+<sub>scikit-learn · RDKit · Streamlit · <a href="https://github.com/allen1407/Molecular-solubility">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://sangath-nu.vercel.app"><img src="images/sangath.webp" alt="Sangath sign-in page in Konkani, with a Goan house by the sea"></a>
