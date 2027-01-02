@@ -17,8 +17,6 @@ I'm a computer engineering student in Mumbai. I like building things people can 
 
 Most lip-sync is tuned for English. **[indic-viseme](https://github.com/allen1407/indic-phoneme-visemes)** is my open-source library that reads 22 Indian languages in their own scripts, with no transliteration and no dependencies, and turns them into nine timed mouth shapes. It knows the rules that change what a mouth does: the silent schwa in Hindi and Marathi but not in Sanskrit, the held consonants of Tamil and Malayalam.
 
-<div align="center"><img src="images/visemes.webp" width="72%" alt="The nine mouth shapes, A to H and X, on the avatar's face, from the front and the side"></div>
-
 Pass it a sentence and the length of your audio, and it hands back the shapes with their timings, ready for Three.js, Unity or a 2D sprite. MIT licensed, with a demo that speaks through Bhashini.
 
 **[Type a word and watch him say it](https://allen-peter-seven.vercel.app/#talk)** &nbsp;·&nbsp; **[The library](https://github.com/allen1407/indic-phoneme-visemes)**
